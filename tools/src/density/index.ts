@@ -133,7 +133,7 @@ function cells(line: string): string[] {
  *
  *     | Ingredient | Fact | Source | Aliases | Liquid | Note |
  *     |---|---|---|---|---|---|
- *     | all-purpose flour | 1 cup = 120 g | house | all purpose flour; flour | | spooned and leveled |
+ *     | all-purpose flour | 1 cup = 130 g | house | all purpose flour; flour | | spooned and leveled |
  *
  * Ingredient, Fact and Source are required columns; Aliases, Liquid and Note may be left out.
  * Rows that cannot be used become problems (with their line); a row out of alphabetical order

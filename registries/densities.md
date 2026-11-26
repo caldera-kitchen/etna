@@ -15,7 +15,7 @@ House values are Vincent's.
 
 | Ingredient | Fact | Source | Aliases | Liquid | Note |
 |---|---|---|---|---|---|
-| all-purpose flour | 1 cup = 120 g | house | all purpose flour; unbleached all purpose flour; flour; kate flour | | spooned and leveled; a scooped cup can weigh 140 g or more; kate flour is home heat-treated all-purpose flour with cornstarch |
+| all-purpose flour | 1 cup = 130 g | house | all purpose flour; unbleached all purpose flour; flour; kate flour | | spooned into the cup, the excess cut away with a knife, then leveled; Vincent's scale, 2026-11-25, three times each: 1 cup 129–132 g, 1 1/2 cups 198 g, 2 cups 258–270 g (about 132 g per cup); labels and USDA give 120 to 125 g, a scooped cup 140 g or more; kate flour is home heat-treated all-purpose flour with cornstarch |
 | brown sugar | 1 cup = 220 g | house | | | packed |
 | butter | 8 tbsp = 113 g | package | unsalted butter | | one US stick, 4 oz, marked in tablespoons on the wrapper |
 | cornstarch | 1 cup = 128 g | USDA FoodData Central, SR Legacy 169698 "Cornstarch", consulted 2026-11-06 | corn starch | | |

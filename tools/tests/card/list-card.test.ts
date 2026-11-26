@@ -37,7 +37,7 @@ describe('renderListCard', () => {
   });
 
   it('marks a total made through a density, and says what it was made from', () => {
-    expect(html).toMatch(/<td class="ingr-qty">≈ 240<\/td><td class="ingr-unit">g<\/td><td class="ingr-item">all-purpose flour<span class="ingr-note list-from"> \(120 g \+ 1 cup\)<\/span>/);
+    expect(html).toMatch(/<td class="ingr-qty">≈ 250<\/td><td class="ingr-unit">g<\/td><td class="ingr-item">all-purpose flour<span class="ingr-note list-from"> \(120 g \+ 1 cup\)<\/span>/);
   });
 
   it('prints the footer: no density, and oz of a liquid', () => {

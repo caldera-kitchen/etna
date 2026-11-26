@@ -139,7 +139,7 @@ describe('parseDensities', () => {
     const facts = real.rows.map((r) => `${r.ingredient}: ${r.measure.quantity.raw} ${r.measure.unit.name} = ${r.grams} g`);
     // The first five rows, as entered; later rows are added as recipes need them.
     expect(facts).toEqual(
-      expect.arrayContaining(['water: 1 cup = 240 g', 'sugar: 1 cup = 200 g', 'brown sugar: 1 cup = 220 g', 'all-purpose flour: 1 cup = 120 g', 'butter: 8 tablespoon = 113 g']),
+      expect.arrayContaining(['water: 1 cup = 240 g', 'sugar: 1 cup = 200 g', 'brown sugar: 1 cup = 220 g', 'all-purpose flour: 1 cup = 130 g', 'butter: 8 tablespoon = 113 g']),
     );
     expect(facts).toContain('Morton kosher salt: 2 cup = 489 g');
     for (const r of real.rows) expect(r.source, r.ingredient).not.toBe('');

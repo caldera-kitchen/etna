@@ -66,7 +66,7 @@ describe('combinedList', () => {
   it('totals a weight with a volume only through the density table, marked ≈', () => {
     const two = () => [member('a/one', 'One', ['120 g all-purpose flour']), member('a/two', 'Two', ['1 cup all-purpose flour'])];
     const withTable = combinedList(two());
-    expect(lines(withTable)).toEqual(['≈ 240 g  all-purpose flour (120 g + 1 cup)']);
+    expect(lines(withTable)).toEqual(['≈ 250 g  all-purpose flour (120 g + 1 cup)']);
     const amount = withTable.list.items[0].amounts[0];
     expect(amount.converted?.by).toBe('density');
     expect(amount.converted?.approximate).toBe(true);
