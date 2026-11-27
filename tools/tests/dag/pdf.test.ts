@@ -290,8 +290,8 @@ describe('the same bytes in every JavaScript engine', () => {
   // layout or drawing, or to one of these recipes, changes them on purpose: update them then,
   // after checking the PDFs.
   const PINNED: [string, string, string][] = [
-    ['next-day-soft-cinnamon-rolls', 'flow', '1f0c60e3812c37916fa72484d866622a073290cf0acbfe7d2109e272de245dcb'],
-    ['easter-bread', 'dense', 'dd8bf260aaf649617f839331e4b354ee3a847d0cab97fa3dd36fdd4dfa560c01'],
+    ['next-day-soft-cinnamon-rolls', 'flow', 'f172cb737f291332426ebf994539c0593ec17158ec056571acd2f4e204afda54'],
+    ['easter-bread', 'dense', '21ee41eb89d8c5953e7a5558197d121a07e05643e9e517a0887994c709de288d'],
     ['nana-palumbos-meatloaf', 'station', '4cb73792e00fb0fc0151bd1178580e4c41b7d4ad65b4372e51109b935647a88c'],
   ];
   const sha256 = (bytes: Uint8Array): string => createHash('sha256').update(bytes).digest('hex');

@@ -146,8 +146,12 @@ describe('every recipe that ships', () => {
 
   const twoColumns = pinned({ columns: '2' });
 
+  // Top-level steps after the components are still valid Etna, though the cookbook's cinnamon
+  // rolls now put them under a component (ADR 0023): this copy keeps the earlier shape.
+  const closingSteps = (): Recipe => parse(readFileSync(join(ETNA_ROOT, 'tools', 'tests', 'dag', 'closing-steps.md'), 'utf8'));
+
   it('draws each component of a multi-component recipe as a titled container', () => {
-    const recipe = example('next-day-soft-cinnamon-rolls');
+    const recipe = closingSteps();
     const layout = layoutDag(recipe, { theme: plain });
     checkInvariants(recipe, layout, plain);
     const containers = byKind(layout, 'component');
