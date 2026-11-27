@@ -12,9 +12,7 @@ extra:
 
 ## Bread
 
-### Yeast mixture
-
-#### Proof the yeast
+### Proof the yeast
 
 - 20 g SAF Gold Instant Yeast
 - 40 g water
@@ -38,8 +36,6 @@ Gently melt the butter.
 Whisk eggs and vanilla in a bowl. Whisk in the remaining sugar. Then add the cold milk and butter.
 
 ### Add the yeast mixture
-
-- [yeast mixture](#yeast-mixture)
 
 Next whisk in the yeast mixture. Move liquid ingredients to mixer bowl.
 

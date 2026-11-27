@@ -99,7 +99,9 @@ Whisk the brown sugar, tapioca starch, cinnamon, and salt; whisk in the heavy cr
 
 Off heat, stir in the vanilla. Cool until spreadable before applying.
 
-## Roll and fill
+## Cinnamon rolls
+
+### Roll and fill
 
 - [dough](#dough)
 - [cinnamon goo filling](#cinnamon-goo-filling)
@@ -107,15 +109,15 @@ Off heat, stir in the vanilla. Cool until spreadable before applying.
 
 On a lightly floured surface, roll the dough to roughly *18×18 inches*. The dough is soft and won't hold a tight cylinder, so handle it gently. Spread the cooled cinnamon goo evenly over the dough.
 
-## Slice and pan
+### Slice and pan
 
 Roll up into a loose cylinder. Trim the ends if needed and slice into 12 even rolls with floss. Line a *12×16-inch pan* with parchment and arrange the rolls 3×4. Cover and let rise while the oven preheats.
 
-## Bake
+### Bake
 
 *Preheat the oven to 325°F*, rack upper-middle (no stone or steel). Bake *30–35 minutes*, rotating halfway; tent if browning early. Target *190°F internal* temperature.
 
-## Frost
+### Frost
 
 - [cream cheese frosting](#cream-cheese-frosting)
 

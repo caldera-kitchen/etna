@@ -29,7 +29,7 @@ Four of the dishes, to look at first:
 9. [Navy Bean Soup](navy-bean-soup/recipe.md) — Beans brined the night before, in a component whose heading says when, and an ingredient that names its alternatives.
 10. [Nana Palumbo's Meatloaf (Traditional Form)](nana-palumbos-meatloaf-traditional-form/recipe.md) — A traditional recipe in parts, with the tomato sauce listed in two of them.
 11. [Nana Palumbo's Meatloaf](nana-palumbos-meatloaf/recipe.md) — A sauce mixed while the loaf bakes: two components, and a third, *Finish*, that brings them together.
-12. [Next-Day Soft Cinnamon Rolls](next-day-soft-cinnamon-rolls/recipe.md) — A dough with two components inside it, an amount on a link (104 g of the mashed potato), and steps after the components.
+12. [Next-Day Soft Cinnamon Rolls](next-day-soft-cinnamon-rolls/recipe.md) — A dough with two components inside it, an amount on a link (104 g of the mashed potato), and a component that brings the parts together.
 13. [Easter Bread (Traditional Form)](easter-bread-traditional-form/recipe.md) — Two ways to knead, written as two named directions, one after the other.
 14. [Easter Bread](easter-bread/recipe.md) — A Choose between two mixers, a Checkpoint under *Bake*, an optional frosting and a labeled Storage note.
 15. [Italian Wedding Soup (Traditional Form)](italian-wedding-soup-traditional-form/recipe.md) — The traditional example SPEC §4.1 quotes: four parts, and *Serve* with directions only.
@@ -65,11 +65,12 @@ Four of the dishes, to look at first:
 | Step names in traditional directions | Navy Bean Soup (Traditional Form) | §4.1 |
 | Steps one after another, with no components | Malted Chocolate, Pistachio | §4 |
 | Components; a link to a component | Potato Soup, Frosty Chocolate, Navy Bean Soup, the meatloaf, Cinnamon Rolls, Easter Bread, Italian Wedding Soup, Chili with Short Ribs | §4, §6, §7 |
-| A component inside a component | Potato Soup, Cinnamon Rolls, Easter Bread | §4 |
+| A component inside a component | Potato Soup, Cinnamon Rolls | §4 |
 | A group: a heading that holds only components | Chili with Short Ribs (`## Pressure Cooker`) | §7 |
 | A component linked at two steps | Chili with Short Ribs (the beef) | §6, §7 |
 | A step set apart before the components | An Etna Recipe | §4, §7 |
-| Steps after the components | Cinnamon Rolls, An Etna Recipe | §7 |
+| The steps that bring the parts together, as a component | Cinnamon Rolls, the meatloaf (*Finish*) | §7 |
+| Steps after the components | An Etna Recipe | §7 |
 | An amount on a link; the chart's "makes" caption | Cinnamon Rolls, Chili with Short Ribs; Cinnamon Rolls | §6 |
 | A link to a single step | Italian Wedding Soup | §6 |
 | A link to another recipe | Deviled Eggs | §6 |
