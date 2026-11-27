@@ -128,19 +128,24 @@ result is used later (a dough, a sauce, a frosting). A heading with no sub-headi
   lines (a part whose only direction is its own name written as a label, or a part that no
   step brings in), there is nowhere true to put them: do not convert; leave the recipe for
   the author (section 9).
-- **A mixture made apart and set aside inside one part** ("Combine yeast, water, and 8
-  grams of sugar in a bowl. … Set aside for 15 minutes…", later "Next whisk in the yeast
-  mixture.") is a **sub-component** of that part, named with the prose's own noun (Easter
-  Bread's `### Yeast mixture`, with its step under it as `####`). Link it where the prose
-  brings it back. Do this only when
-  the prose names the mixture when it comes back; otherwise leave the steps on the chain.
-- **A mixture made apart in a recipe with no parts**, named when it comes back: where it
-  is made decides its place. Made in the **middle** of the main chain (Potato Soup's white
-  sauce, stirred up between two soup steps), it is a **sub-component** of the component the
-  chain sits in, so the chain is not cut in two. Made **before** the chain starts (the dry mix
-  whisked first, then the batter), it is a **top-level component**. Either way it is named
-  with the directions' noun, and the main chain's component takes the noun of what is
-  made (`## Dough`, `## Cake`), not *Assembly*, unless the recipe's own word is assembly.
+- **A component is one of the things the cook makes.** A part becomes a component only when
+  a cook would list it among what they make: "the dough, the filling, the streusel". It is
+  made in its own stretch of work and waits until a later stage brings it in. Ask: would the
+  cook say "first I make the …"? The original's ingredient parts usually name these things
+  already.
+- **A mixture made on the way is a step, not a component.** Whisking the milk, butter and
+  eggs for a dough, proofing yeast in warm water, whisking an egg wash to brush on: each is a
+  step of the component it serves, even when it is made in another bowl and the prose names
+  it again ("add the milk mixture to the flour mixture"). On the chart it sits in that
+  component's column; the extra bowl is not drawn.
+- **Where a thing made apart goes.** Made in the **middle** of a chain (Potato Soup's white
+  sauce, stirred up while the potatoes boil), it is a **sub-component** of the component the
+  chain sits in, so the chain is not cut in two. Made **before** the chain starts, it is a
+  **top-level component**. Either way it takes the directions' own noun.
+- **The steps that bring the things together are a component too**, named for what they
+  make (`## Kolaches`, `## Cake`, `## Rolls`), never *Assembly* unless the recipe's own word
+  is assembly. The card then titles those steps, and each thing that comes in from an earlier
+  part is named at the step that uses it.
 - **A recipe with no parts usually needs no components.** Write its steps as `##` headings.
   Add components only when the directions themselves make two things separately and join
   them ("While it is baking, combine remaining tomato sauce…", then "carefully pour the
@@ -159,10 +164,9 @@ result is used later (a dough, a sauce, a frosting). A heading with no sub-headi
   with the noun from the recipe's own words, the hoisted card groups the ingredients under
   those names, and the chart frames each. Components are nouns (what is made), steps are
   verb phrases (what is done): SPEC §4, Naming.
-- **Steps after the last component may stay top-level** when they are the recipe's own
-  final steps (bake, serve). The card prints such a step under its own heading, apart from
-  the component before it. Wrap them in a component (the assembly, see section 5) only
-  when the assembly itself is a thing worth naming.
+- **Steps after the last component** belong to the component that brings the things
+  together, named for what it makes (above). The card then prints them under that heading,
+  not as if they continued the component before them.
 - **The first directions of the recipe, when they only prepare equipment** (a first
   direction that only preheats the oven), may each
   stand as a top-level step before the components, one step per direction. They
@@ -433,8 +437,8 @@ After the first 45 minutes, carefully pour the sauce mixture over the meatloaf a
   one (`### Assembly`, `### Day 2`, `### Finish`), keeping its name. When the merge
   happens inside another part's steps (the cinnamon rolls' *Mix* takes the yudane and the
   mashed potato), link there. Only when the joining steps belong to no part (a recipe without
-  parts, or labels that are not parts) write them as top-level steps after the components
-  (section 1, *Steps after the last component*), and flag.
+  parts, or labels that are not parts) put them under a component named for what they make
+  (section 1, *The steps that bring the things together*), and flag.
 - **When the original never joins two branches** (a frosting that is made and never
   spread), leave
   them apart: the chart shows two separate graphs. Do not write a joining step. Flag it

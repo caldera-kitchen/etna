@@ -13,7 +13,7 @@ reasoning, and the alternative we rejected.
 | [0005](0005-provenance-and-versioning.md) | Provenance lives in the generated file; one bundled toolchain version | Accepted |
 | [0006](0006-acyclic-dataflow-and-callouts.md) | Canonical graph is acyclic dataflow; control flow is callout annotations + an optional procedure view | Accepted |
 | [0007](0007-drop-tags.md) | Drop authored tags from the format | Accepted |
-| [0008](0008-single-step-sub-preparations.md) | Single-step sub-preparations nest as sub-components | Accepted |
+| [0008](0008-single-step-sub-preparations.md) | Single-step sub-preparations nest as sub-components | Superseded by 0023 |
 | [0009](0009-choose-and-callout-strictness.md) | `Choose` for exclusive alternatives; callout strictness follows topology | Accepted; its informational keywords replaced by 0019 |
 | [0010](0010-traditional-parts-as-headings.md) | Traditional form: a part is a heading, paired by name | Accepted |
 | [0011](0011-notes-last-h2.md) | Notes are one section, the last H2, printed only when asked | Accepted |
@@ -28,5 +28,6 @@ reasoning, and the alternative we rejected.
 | [0020](0020-charts-fitted-to-the-sheet.md) | A chart is fitted to a screen or a sheet, and takes the layout that prints largest | Accepted |
 | [0021](0021-a-chart-box-is-the-heading-and-the-marked-words.md) | A chart box is the step's heading and the words its instruction marks | Accepted |
 | [0022](0022-a-mark-may-have-a-kind-read-from-the-registries.md) | A mark may have a kind, read from the registries | Accepted |
+| [0023](0023-components-are-the-things-the-cook-makes.md) | Components are the things the cook makes | Accepted |
 
 New decisions get the next number.

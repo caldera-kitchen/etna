@@ -1,6 +1,6 @@
 # 0008 — Single-step sub-preparations nest as sub-components
 
-Status: Accepted
+Status: Superseded by [0023](0023-components-are-the-things-the-cook-makes.md)
 
 > Decided 2026-06-27; refined 2026-11-07 by the guidance in SPEC §4.
 
