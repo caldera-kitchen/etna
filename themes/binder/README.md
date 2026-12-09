@@ -8,9 +8,9 @@ paragraphs, notes at the foot of the page. Modeled on the MacGourmet *Binder* th
 etna card path/to/recipe --theme binder --pdf --out card.pdf
 ```
 
-Spaced paragraphs, no step numbers, no rules between steps, step
-labels run in, bold small caps. Structured recipes use the `hoisted` layout — one
-ingredient table, grouped by component, then the directions. The recipe's picture stands at
+Spaced paragraphs, no step numbers, no rules between steps, each step's name on a line of
+its own above its direction, bold small caps. Structured recipes use the `hoisted` layout —
+one ingredient table, grouped by component, then the directions. The recipe's picture stands at
 the top right corner of the frame, 1.6 in square (`--binder-picture`) in a thin frame of its
 own, the title to its left and the title's rule stopping short of it. What follows comes up
 under the title, beside the picture: an ingredient table and a section's name keep to its

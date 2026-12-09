@@ -1,6 +1,6 @@
 /* Binder / Classic — a letter-size binder page with a ruled frame. Spaced paragraphs, no
-   step numbers, no rules between steps; step labels run in, bold small caps. The look of
-   the original MacGourmet Binder pages.
+   step numbers, no rules between steps; each step's name on a line of its own, bold small
+   caps. The look of the original MacGourmet Binder pages.
 
    The renderer's core stylesheet comes first; this file holds only what makes Binder Binder.
    See ../README.md for the classes and custom properties. */
@@ -144,8 +144,7 @@
 .direction { padding: 0.409rem 0; }
 .direction-number { display: none; }
 .direction-text { line-height: 1.3; }
-.direction-label { font-weight: bold; font-variant: small-caps; }
-.direction-label::after { content: ":"; }
+.direction-label { display: block; font-weight: bold; font-variant: small-caps; }
 .direction-extra { margin: 0 0 0.545rem 1.804rem; }
 .direction-extra .md-list { margin-top: 0; }
 
