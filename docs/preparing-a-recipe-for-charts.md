@@ -34,7 +34,7 @@ draws them as the step's input.
 
 - 115 g dark chocolate
 
-*Reduce the speed*, drop in the chunks of dark chocolate, then *return to high* and blend *until the mixture reaches 170°F*.
+*At reduced speed*, drop in the chunks of dark chocolate, then *return to high* and blend *until the mixture reaches 170°F*.
 ```
 
 ## 3. Mark the few words the box should add
@@ -65,6 +65,12 @@ Do not mark:
 - **what the heading already says.** Under "Blend the base", "Blend" is not marked.
 - **whole sentences.** A mark is a few words. "Chill until cold." under "Chill" is marked
   not at all: the box says "Chill".
+- **an action that comes before the heading's.** The box shows the heading first and each
+  mark after it, so a reader takes them in that order. In "Remove from heat and fold in the
+  nuts." under "Fold in the nuts", marking *Remove from heat* makes the box read: Fold in the
+  nuts / Remove from heat, as if the pan came off the heat after the nuts went in. Mark the
+  state the step happens in instead: "*Off heat*, fold in the nuts." reads: Fold in the nuts /
+  Off heat. If the earlier action takes time or work of its own, make it a step.
 
 Keep a comma or a full stop outside the asterisks; inside, it shows in the box.
 
@@ -110,12 +116,12 @@ the kind of thing it says, the lines the box takes, and a summary. For Malted Ch
 first lines read:
 
 ```text
-  Blend the base  (line 9; 4 lines)
+  Blend the base  (line 11; 4 lines)
     on high                          setting "high"
     in a Vitamix                     tool "Vitamix" (machine)
     for 5 minutes                    duration "5 minutes"
-  Add the chocolate  (line 21; 5 lines)
-    Reduce the speed                 action "Reduce"
+  Add the chocolate  (line 23; 5 lines)
+    At reduced speed                 setting "reduced speed"
     return to high                   action "return", setting "high"
     until the mixture reaches 170°F  temperature "170°F" (to reach)
 ```

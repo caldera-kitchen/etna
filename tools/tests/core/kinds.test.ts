@@ -91,6 +91,7 @@ describe('settings', () => {
     expect(read('medium heat')).toEqual(['setting=medium heat']);
     expect(read('on high speed')).toEqual(['setting=high speed']);
     expect(read('return to high')).toEqual(['action=return', 'setting=high']);
+    expect(read('Off heat')).toEqual(['setting=Off heat']);
   });
 
   it('are a speed with its number', () => {

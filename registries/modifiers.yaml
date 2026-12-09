@@ -45,6 +45,12 @@ modifiers:
   # on slow speed, slow speed 8 minutes
   - name: slow
     kind: level
+  # at reduced speed: lower than the step before
+  - name: reduced
+    kind: level
+  # off heat: the step happens with the heat off
+  - name: off
+    kind: level
   # dials
   - name: heat
     kind: dial

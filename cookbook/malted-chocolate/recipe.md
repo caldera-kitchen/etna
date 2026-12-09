@@ -24,7 +24,7 @@ Blend *on high* *in a Vitamix* *for 5 minutes*.
 
 - 115 g dark chocolate
 
-*Reduce the speed*, drop in the chunks of dark chocolate, then *return to high* and blend *until the mixture reaches 170°F*.
+*At reduced speed*, drop in the chunks of dark chocolate, then *return to high* and blend *until the mixture reaches 170°F*.
 
 ## Add the cream
 
