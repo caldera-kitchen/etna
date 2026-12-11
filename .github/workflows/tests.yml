@@ -11,7 +11,7 @@
 #   Chrome at /usr/bin/google-chrome, where the tests look (src/card/pdf.ts). Without one those
 #   tests are skipped, not failed, so the job checks that it is there.
 # - pdftotext (poppler-utils) for one group of paging tests; installed below.
-# - The author's private recipes/ folder for about twenty corpus tests: not in
+# - The author's private recipe-collection/ folder for about twenty corpus tests: not in
 #   this repository, so they are skipped here, as in any clone.
 
 name: Tests

@@ -10,7 +10,7 @@ import { ETNA_ROOT } from '../../src/node/files.ts';
 
 const COOKBOOK = join(ETNA_ROOT, 'cookbook');
 /** The personal collection sits beside the `etna` checkout; it is not part of this repo. */
-const COLLECTION = process.env.ETNA_COLLECTION ?? join(ETNA_ROOT, '..', 'recipes');
+const COLLECTION = process.env.ETNA_COLLECTION ?? join(ETNA_ROOT, '..', 'recipe-collection');
 
 function errorsOf(results: FileResult[]): string[] {
   return results.flatMap((r) =>
