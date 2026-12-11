@@ -216,11 +216,11 @@ Both must pass.
 
 Linter fixtures live in `../tests/linter/<case>/{input.md,expected.yaml}`. Corpus tests also
 run over `../cookbook/` and, when it is present next to the `etna` checkout, a
-`recipe-collection/` folder. `tests/cookbook/` checks every recipe in `../cookbook/` (lint,
+`recipes/` folder. `tests/cookbook/` checks every recipe in `../cookbook/` (lint,
 format, cards, charts, the lessons in its README). The suite needs no network.
 
 The summary counts skipped tests. They are skipped, not failed, when what they need is missing:
-the `recipe-collection/` folder (the author's own, not published, so a clone of this
+the `recipes/` folder (the author's own, not published, so a clone of this
 repository skips them; about twenty tests), a Chrome-family browser for the card paging tests
 (found in its usual place, or named by `ETNA_BROWSER`), and `pdftotext` (Poppler) for one group
 of them. Two theme tests never apply to the list-only `shopping` style and are always skipped

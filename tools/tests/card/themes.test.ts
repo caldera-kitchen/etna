@@ -13,7 +13,7 @@ import { listThemes, loadTheme, THEMES_DIR } from '../../src/card/node.ts';
 import { ETNA_ROOT, findRecipes, loadUnits, readRecipe } from '../../src/node/files.ts';
 
 const COOKBOOK = join(ETNA_ROOT, 'cookbook');
-const COLLECTION = process.env.ETNA_COLLECTION ?? join(ETNA_ROOT, '..', 'recipe-collection');
+const COLLECTION = process.env.ETNA_COLLECTION ?? join(ETNA_ROOT, '..', 'recipes');
 const SAMPLE_SIZE = 40;
 
 const count = (html: string, needle: string) => html.split(needle).length - 1;

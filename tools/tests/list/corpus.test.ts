@@ -11,7 +11,7 @@ import { consolidate, type Amount, type ConsolidateOptions, type ListSource } fr
 import { add, equals, rangeOf, type RationalRange } from '../../src/list/rational.ts';
 import { loadUnits } from '../../src/node/files.ts';
 
-const COLLECTION = process.env.ETNA_COLLECTION ?? join(ETNA_ROOT, '..', 'recipe-collection');
+const COLLECTION = process.env.ETNA_COLLECTION ?? join(ETNA_ROOT, '..', 'recipes');
 
 function load(root: string): ListSource[] {
   if (!existsSync(root)) return [];

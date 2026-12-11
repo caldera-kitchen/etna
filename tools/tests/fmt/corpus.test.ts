@@ -11,7 +11,7 @@ import { formatOnce } from '../../src/fmt/pass.ts';
 import { ETNA_ROOT, findRecipes } from '../../src/node/files.ts';
 import { allCallouts, allLines, format, meaningDifferences, parse, proseDifferences, units, withoutScales } from './helpers.ts';
 
-const COLLECTION = join(process.env.ETNA_COLLECTION ?? join(ETNA_ROOT, '..', 'recipe-collection'), 'recipes');
+const COLLECTION = join(process.env.ETNA_COLLECTION ?? join(ETNA_ROOT, '..', 'recipes'), 'recipes');
 
 const corpora: { name: string; dir: string | null }[] = [
   { name: 'cookbook', dir: join(ETNA_ROOT, 'cookbook') },
